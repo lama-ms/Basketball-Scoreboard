@@ -1,0 +1,57 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Scoreboard</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+
+        <div class="container">
+
+           <div class="team">
+                <h3 class="sign">HOME</h3>
+                <h2 class="score" id="sum-el1">0</h2>
+
+                <div class="buttons">
+                <button onclick="homeadd1()" >+1 </button>
+                <button onclick="homeadd2()" >+2 </button>
+                <button onclick="homeadd3()" >+3 </button>
+                </div>
+                
+                <button class="reset" onclick="reset1()"> Reset </button>
+            </div>
+               
+            <div class="center">
+                <div id="time"> </div>
+                <p id="lead"> </p>
+            </div>
+
+            <div class="team">
+                <h3 class="sign">GUEST</h3>
+                <h2 class="score" id="sum-el2"> 0</h2>
+            
+
+                <div class="buttons">
+                <button id="g1" onclick="guestadd1()" >+1 </button>
+                <button id="g2" onclick="guestadd2()" >+2 </button>
+                <button id="g3" onclick="guestadd3()" >+3 </button>
+                </div>
+
+                <button class="reset" onclick="reset2()"> Reset </button>
+            </div>
+
+        </div>
+
+        <div class="bottom-control">
+            <button class="timer" onclick="startTimer()">Start Timer </button>
+            <button class="pause" onclick="pauseTimer()">Pause Timer</button>
+            <button class="chTimee" onclick="chTimer()">Change Timer</button>
+            <button class="newGame" onclick="newGame()"> New Game </button>
+           
+        </div>
+
+
+        <script src="index.js"></script>
+    </body>
+</html>
